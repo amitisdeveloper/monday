@@ -1,0 +1,80 @@
+[
+  {
+    "id": "SHP-001",
+    "description": "Spare parts for DG SET A - alternator",
+    "status": "in_transit",
+    "origin": "Delhi Warehouse",
+    "destination": "LOC-001",
+    "priority": "high",
+    "createdAt": "2025-01-16T10:30:00Z",
+    "expectedDelivery": "2025-01-20T14:00:00Z",
+    "assignedTo": "Rajesh Kumar",
+    "itemCount": 5,
+    "projectId": "HELA-002"
+  },
+  {
+    "id": "SHP-002",
+    "description": "HVAC filters for ZONE B replacement",
+    "status": "delivered",
+    "origin": "Mumbai Warehouse",
+    "destination": "LOC-003",
+    "priority": "medium",
+    "createdAt": "2025-01-14T08:00:00Z",
+    "expectedDelivery": "2025-01-18T16:00:00Z",
+    "assignedTo": "Arun Singh",
+    "itemCount": 12,
+    "projectId": "HELA-003"
+  },
+  {
+    "id": "SHP-003",
+    "description": "Water treatment chemicals refill",
+    "status": "pending",
+    "origin": "Bangalore Warehouse",
+    "destination": "LOC-004",
+    "priority": "high",
+    "createdAt": "2025-01-18T09:15:00Z",
+    "expectedDelivery": "2025-01-21T10:00:00Z",
+    "assignedTo": "Suresh Patel",
+    "itemCount": 8,
+    "projectId": "HELA-004"
+  },
+  {
+    "id": "SHP-004",
+    "description": "Antenna components - cable assembly",
+    "status": "in_transit",
+    "origin": "Delhi Warehouse",
+    "destination": "LOC-002",
+    "priority": "critical",
+    "createdAt": "2025-01-17T13:45:00Z",
+    "expectedDelivery": "2025-01-19T11:00:00Z",
+    "assignedTo": "Rajesh Kumar",
+    "itemCount": 3,
+    "projectId": "HELA-001"
+  },
+  {
+    "id": "SHP-005",
+    "description": "Fuel filters and service kit for DG SET E",
+    "status": "pending",
+    "origin": "Kolkata Warehouse",
+    "destination": "LOC-005",
+    "priority": "medium",
+    "createdAt": "2025-01-18T11:00:00Z",
+    "expectedDelivery": "2025-01-22T09:00:00Z",
+    "assignedTo": "Deepak Verma",
+    "itemCount": 4,
+    "projectId": "HELA-005"
+  },
+  {
+    "id": "SHP-006",
+    "description": "UPS battery module replacement",
+    "status": "delivered",
+    "origin": "Mumbai Warehouse",
+    "destination": "LOC-002",
+    "priority": "high",
+    "createdAt": "2025-01-13T07:30:00Z",
+    "expectedDelivery": "2025-01-17T15:00:00Z",
+    "assignedTo": "Priya Sharma",
+    "itemCount": 2,
+    "projectId": "HELA-002"
+  }
+]

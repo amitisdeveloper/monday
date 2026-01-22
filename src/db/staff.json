@@ -1,0 +1,42 @@
+[
+  {
+    "id": "EMP001",
+    "name": "Amit Sharma",
+    "role": "Technician",
+    "department": "Power System",
+    "avatar": "AS",
+    "status": "active"
+  },
+  {
+    "id": "EMP002",
+    "name": "Neha Verma",
+    "role": "Supervisor",
+    "department": "HVAC",
+    "avatar": "NV",
+    "status": "active"
+  },
+  {
+    "id": "EMP003",
+    "name": "Rajesh Kumar",
+    "role": "Engineer",
+    "department": "Electrical",
+    "avatar": "RK",
+    "status": "active"
+  },
+  {
+    "id": "EMP004",
+    "name": "Priya Singh",
+    "role": "Technician",
+    "department": "Mechanical",
+    "avatar": "PS",
+    "status": "active"
+  },
+  {
+    "id": "EMP005",
+    "name": "Vikram Patel",
+    "role": "Manager",
+    "department": "Operations",
+    "avatar": "VP",
+    "status": "active"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "title": "Diesel Genset A1 - Fuel leak detected",
+    "description": "Minor fuel leak from main tank connection",
+    "priority": "high",
+    "status": "review",
+    "location_id": 1,
+    "asset_id": 1,
+    "assignee_id": 1,
+    "created_at": "2025-01-18T06:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "HVAC System - Temperature control malfunction",
+    "description": "System not maintaining set temperature",
+    "priority": "critical",
+    "status": "assigned",
+    "location_id": 2,
+    "asset_id": 7,
+    "assignee_id": 2,
+    "created_at": "2025-01-18T07:30:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Transformer Unit - Unusual noise",
+    "description": "Humming noise detected during operation",
+    "priority": "medium",
+    "status": "pending",
+    "location_id": 3,
+    "asset_id": 8,
+    "assignee_id": 3,
+    "created_at": "2025-01-18T08:00:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Water Pump - Reduced flow rate",
+    "description": "Output pressure below optimal level",
+    "priority": "high",
+    "status": "inProgress",
+    "location_id": 4,
+    "asset_id": 5,
+    "assignee_id": 4,
+    "created_at": "2025-01-18T08:45:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Solar Panel Array - Panel damage",
+    "description": "Two panels showing reduced output",
+    "priority": "medium",
+    "status": "pending",
+    "location_id": 3,
+    "asset_id": 3,
+    "assignee_id": 3,
+    "created_at": "2025-01-18T09:15:00Z"
+  },
+  {
+    "id": 6,
+    "title": "Diesel Genset C1 - Scheduled maintenance",
+    "description": "Routine maintenance and inspection due",
+    "priority": "low",
+    "status": "waiting",
+    "location_id": 1,
+    "asset_id": 4,
+    "assignee_id": 5,
+    "created_at": "2025-01-18T09:45:00Z"
+  },
+  {
+    "id": 7,
+    "title": "Diesel Genset D1 - Engine oil change",
+    "description": "Oil level below minimum threshold",
+    "priority": "high",
+    "status": "assigned",
+    "location_id": 5,
+    "asset_id": 6,
+    "assignee_id": 6,
+    "created_at": "2025-01-18T10:30:00Z"
+  },
+  {
+    "id": 8,
+    "title": "Diesel Genset B1 - Performance check",
+    "description": "Load test required before next deployment",
+    "priority": "medium",
+    "status": "resolved",
+    "location_id": 2,
+    "asset_id": 2,
+    "assignee_id": 2,
+    "created_at": "2025-01-17T14:00:00Z"
+  },
+  {
+    "id": 9,
+    "title": "HVAC System - Filter replacement",
+    "description": "Air filter needs replacement",
+    "priority": "low",
+    "status": "resolved",
+    "location_id": 2,
+    "asset_id": 7,
+    "assignee_id": 2,
+    "created_at": "2025-01-17T11:00:00Z"
+  },
+  {
+    "id": 10,
+    "title": "Transformer Unit - Calibration",
+    "description": "Output calibration verification needed",
+    "priority": "low",
+    "status": "closed",
+    "location_id": 3,
+    "asset_id": 8,
+    "assignee_id": 3,
+    "created_at": "2025-01-16T10:00:00Z"
+  },
+  {
+    "id": 11,
+    "title": "Water Pump - Vibration issue",
+    "description": "Excessive vibration during operation",
+    "priority": "critical",
+    "status": "inProgress",
+    "location_id": 4,
+    "asset_id": 5,
+    "assignee_id": 4,
+    "created_at": "2025-01-18T11:00:00Z"
+  },
+  {
+    "id": 12,
+    "title": "Solar Panel - Inverter malfunction",
+    "description": "Inverter not converting properly",
+    "priority": "high",
+    "status": "pending",
+    "location_id": 3,
+    "asset_id": 3,
+    "assignee_id": 3,
+    "created_at": "2025-01-18T11:45:00Z"
+  }
+]

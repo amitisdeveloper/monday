@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "complaint_id": 1,
+    "old_status": "pending",
+    "new_status": "assigned",
+    "changed_by": "Admin",
+    "timestamp": "2025-01-18T08:15:00Z"
+  },
+  {
+    "id": 2,
+    "complaint_id": 2,
+    "old_status": "assigned",
+    "new_status": "inProgress",
+    "changed_by": "Rahul Verma",
+    "timestamp": "2025-01-18T09:30:00Z"
+  },
+  {
+    "id": 3,
+    "complaint_id": 3,
+    "old_status": "pending",
+    "new_status": "assigned",
+    "changed_by": "Admin",
+    "timestamp": "2025-01-18T10:00:00Z"
+  },
+  {
+    "id": 4,
+    "complaint_id": 1,
+    "old_status": "assigned",
+    "new_status": "inProgress",
+    "changed_by": "Anita Sharma",
+    "timestamp": "2025-01-18T10:45:00Z"
+  },
+  {
+    "id": 5,
+    "complaint_id": 4,
+    "old_status": "pending",
+    "new_status": "assigned",
+    "changed_by": "Admin",
+    "timestamp": "2025-01-18T11:20:00Z"
+  },
+  {
+    "id": 6,
+    "complaint_id": 2,
+    "old_status": "inProgress",
+    "new_status": "waiting",
+    "changed_by": "Rahul Verma",
+    "timestamp": "2025-01-18T12:30:00Z"
+  },
+  {
+    "id": 7,
+    "complaint_id": 5,
+    "old_status": "pending",
+    "new_status": "assigned",
+    "changed_by": "Admin",
+    "timestamp": "2025-01-18T13:00:00Z"
+  }
+]

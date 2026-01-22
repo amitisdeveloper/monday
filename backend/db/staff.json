@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Verma",
+    "role": "Senior Technician",
+    "location_id": 1,
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "name": "Anita Sharma",
+    "role": "Field Technician",
+    "location_id": 2,
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "name": "Priya Patel",
+    "role": "Field Technician",
+    "location_id": 3,
+    "status": "active"
+  },
+  {
+    "id": 4,
+    "name": "Amit Kumar",
+    "role": "Senior Technician",
+    "location_id": 4,
+    "status": "active"
+  },
+  {
+    "id": 5,
+    "name": "Deepak Singh",
+    "role": "Field Technician",
+    "location_id": 1,
+    "status": "active"
+  },
+  {
+    "id": 6,
+    "name": "Neha Gupta",
+    "role": "Field Technician",
+    "location_id": 5,
+    "status": "active"
+  }
+]

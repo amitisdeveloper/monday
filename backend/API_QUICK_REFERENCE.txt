@@ -1,0 +1,246 @@
+================================================================================
+                    HELA DASHBOARD API QUICK REFERENCE
+================================================================================
+
+BASE URL: http://localhost:3001/api
+
+================================================================================
+1. GET /dashboard/kpis
+================================================================================
+Purpose: Dashboard KPI metrics (project, system, DG, shipment counts)
+Query Params: None
+Response Size: ~500 bytes
+
+SAMPLE RESPONSE:
+{
+  "totalProjects": 5,
+  "operationalProjects": 4,
+  "partialProjects": 1,
+  "nonOperationalProjects": 0,
+  "totalLocations": 5,
+  "totalSystems": 8,
+  "operationalSystems": 7,
+  "totalDGSets": 5,
+  "runningDGSets": 3,
+  "idleDGSets": 1,
+  "maintenanceDGSets": 1,
+  "totalShipments": 6,
+  "pendingShipments": 3,
+  "deliveredShipments": 2,
+  "criticalShipments": 2,
+  "totalActivities": 18
+}
+
+USAGE:
+const kpis = await fetch('http://localhost:3001/api/dashboard/kpis').then(r => r.json())
+
+================================================================================
+2. GET /dashboard/cities
+================================================================================
+Purpose: All locations with system/DG/shipment metrics for each
+Query Params: None
+Response Size: ~3KB (5 locations)
+
+SAMPLE RESPONSE (FIRST ITEM):
+[
+  {
+    "id": "LOC-001",
+    "name": "Delhi DC",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "region": "North",
+    "latitude": 28.7041,
+    "longitude": 77.1025,
+    "projectId": "HELA-001",
+    "systems": {
+      "total": 2,
+      "operational": 2,
+      "avgUptime": 99.5
+    },
+    "dgSets": {
+      "total": 1,
+      "running": 1
+    },
+    "shipments": {
+      "pending": 1,
+      "inTransit": 0,
+      "delivered": 0
+    }
+  },
+  ...
+]
+
+KEY FIELDS:
+- avgUptime: Average uptime percentage across all systems at location
+- operational: Count of operational systems
+- running: Count of running DG sets
+
+================================================================================
+3. GET /dashboard/recent-activity
+================================================================================
+Purpose: Recent operational activities (status changes, logs)
+Query Params: 
+  - limit (optional): Number of activities (default: 10, max: N/A)
+Response Size: ~1-2KB (10 activities)
+
+SAMPLE RESPONSE:
+[
+  {
+    "id": "ACT-001",
+    "taskId": "CMP-0001",
+    "taskTitle": "DG SET A - Fuel level critical",
+    "fromStatus": "todo",
+    "toStatus": "in_progress",
+    "timestamp": "2025-01-18T06:30:00Z",
+    "performedBy": "Rajesh Kumar"
+  },
+  {
+    "id": "ACT-002",
+    "taskId": "CMP-0002",
+    "taskTitle": "ANTENNA A - Signal strength degradation",
+    "fromStatus": "todo",
+    "toStatus": "in_progress",
+    "timestamp": "2025-01-18T08:00:00Z",
+    "performedBy": "Priya Sharma"
+  }
+]
+
+USAGE:
+const activities = await fetch('http://localhost:3001/api/dashboard/recent-activity?limit=5').then(r => r.json())
+
+================================================================================
+4. GET /projects
+================================================================================
+Purpose: All HELA projects with locations, systems, and DG details
+Query Params: None
+Response Size: ~2-3KB (5 projects)
+
+SAMPLE RESPONSE (FIRST PROJECT):
+[
+  {
+    "id": "HELA-001",
+    "name": "ANTENNA A",
+    "description": "Primary antenna transmission system",
+    "status": "operational",
+    "region": "North",
+    "manager": "Rajesh Kumar",
+    "locations": {
+      "total": 1,
+      "list": [
+        {
+          "id": "LOC-001",
+          "name": "Delhi DC",
+          "city": "New Delhi"
+        }
+      ]
+    },
+    "systems": {
+      "total": 1,
+      "operational": 1
+    },
+    "dgSets": {
+      "total": 1,
+      "running": 1
+    }
+  },
+  ...
+]
+
+KEY FIELDS:
+- status: operational | partial | non-operational
+- manager: Assigned project manager name
+- locations.list: Array of locations for this project
+- systems.operational: Count of operational systems
+- dgSets.running: Count of running DG sets
+
+================================================================================
+ADDITIONAL SUPPORTING APIS
+================================================================================
+
+GET /dashboard/systems
+  - Infrastructure systems overview
+  - Returns: total, byStatus, byType, avgUptime, systems[]
+
+GET /dashboard/dg-status
+  - Diesel generator metrics
+  - Returns: total, byStatus, power (capacity/output/utilization), alerts
+
+GET /dashboard/shipments
+  - Logistics tracking
+  - Returns: total, byStatus, byPriority, alerts, shipments[]
+
+================================================================================
+RESPONSE CHARACTERISTICS
+================================================================================
+
+✓ Data is aggregated server-side
+✓ Pre-calculated metrics (counts, totals, percentages)
+✓ No raw JSON file structures sent to frontend
+✓ All responses include IDs for reference/relationships
+✓ Timestamps in ISO 8601 format
+✓ Geographic coordinates included where relevant
+
+================================================================================
+ERROR HANDLING
+================================================================================
+
+All endpoints return 500 on error:
+
+{
+  "error": "Failed to fetch [resource]"
+}
+
+No 404s - all endpoints always return 200 with data (empty arrays if no data)
+
+================================================================================
+FRONTEND INTEGRATION CHECKLIST
+================================================================================
+
+[ ] Fetch /api/dashboard/kpis for KPI cards
+[ ] Fetch /api/dashboard/cities for map markers or location list
+[ ] Fetch /api/dashboard/recent-activity for activity timeline
+[ ] Fetch /api/projects for project overview cards
+[ ] Set up error handling for failed fetches
+[ ] Display timestamp in user's local timezone
+[ ] Cache responses or refresh on interval (15-30 sec)
+[ ] Show loading state while fetching
+
+================================================================================
+CURL EXAMPLES
+================================================================================
+
+# Get KPIs
+curl http://localhost:3001/api/dashboard/kpis
+
+# Get cities
+curl http://localhost:3001/api/dashboard/cities
+
+# Get recent 5 activities
+curl "http://localhost:3001/api/dashboard/recent-activity?limit=5"
+
+# Get all projects
+curl http://localhost:3001/api/projects
+
+# Get DG status
+curl http://localhost:3001/api/dashboard/dg-status
+
+================================================================================
+HTTP STATUS CODES
+================================================================================
+
+200 OK        - Successful request
+500 ERROR     - Server error during processing
+(No 404s, 401s, or 403s implemented)
+
+================================================================================
+PERFORMANCE NOTES
+================================================================================
+
+- Response time: < 100ms
+- All data in memory (JSON files)
+- No database queries
+- No pagination (small dataset)
+- Suitable for real-time dashboard updates
+- Can refresh every 10-30 seconds without issues
+
+================================================================================

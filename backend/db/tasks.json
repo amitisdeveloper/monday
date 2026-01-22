@@ -1,0 +1,134 @@
+[
+  {
+    "id": "CMP-0001",
+    "title": "Generator overheating",
+    "projectId": "PRJ-001",
+    "locationId": 1,
+    "assetId": 1,
+    "assignedTo": 1,
+    "status": "in_progress",
+    "priority": "Critical",
+    "createdAt": "2025-01-18T06:00:00Z"
+  },
+  {
+    "id": "CMP-0002",
+    "title": "HVAC temperature control malfunction",
+    "projectId": "PRJ-003",
+    "locationId": 2,
+    "assetId": 7,
+    "assignedTo": 2,
+    "status": "todo",
+    "priority": "Critical",
+    "createdAt": "2025-01-18T07:30:00Z"
+  },
+  {
+    "id": "CMP-0003",
+    "title": "Transformer unit - unusual noise",
+    "projectId": "PRJ-005",
+    "locationId": 3,
+    "assetId": 8,
+    "assignedTo": 3,
+    "status": "todo",
+    "priority": "Medium",
+    "createdAt": "2025-01-18T08:00:00Z"
+  },
+  {
+    "id": "CMP-0004",
+    "title": "Water pump - reduced flow rate",
+    "projectId": "PRJ-004",
+    "locationId": 4,
+    "assetId": 5,
+    "assignedTo": 4,
+    "status": "in_progress",
+    "priority": "High",
+    "createdAt": "2025-01-18T08:45:00Z"
+  },
+  {
+    "id": "CMP-0005",
+    "title": "Solar panel array - panel damage",
+    "projectId": "PRJ-002",
+    "locationId": 3,
+    "assetId": 3,
+    "assignedTo": 3,
+    "status": "review",
+    "priority": "Medium",
+    "createdAt": "2025-01-18T09:15:00Z"
+  },
+  {
+    "id": "CMP-0006",
+    "title": "Diesel genset C1 - scheduled maintenance",
+    "projectId": "PRJ-001",
+    "locationId": 1,
+    "assetId": 4,
+    "assignedTo": 5,
+    "status": "todo",
+    "priority": "Low",
+    "createdAt": "2025-01-18T09:45:00Z"
+  },
+  {
+    "id": "CMP-0007",
+    "title": "Diesel genset D1 - engine oil change",
+    "projectId": "PRJ-001",
+    "locationId": 5,
+    "assetId": 6,
+    "assignedTo": 6,
+    "status": "in_progress",
+    "priority": "High",
+    "createdAt": "2025-01-18T10:30:00Z"
+  },
+  {
+    "id": "CMP-0008",
+    "title": "Diesel genset B1 - performance check",
+    "projectId": "PRJ-001",
+    "locationId": 2,
+    "assetId": 2,
+    "assignedTo": 2,
+    "status": "done",
+    "priority": "Medium",
+    "createdAt": "2025-01-17T14:00:00Z"
+  },
+  {
+    "id": "CMP-0009",
+    "title": "HVAC system - filter replacement",
+    "projectId": "PRJ-003",
+    "locationId": 2,
+    "assetId": 7,
+    "assignedTo": 2,
+    "status": "done",
+    "priority": "Low",
+    "createdAt": "2025-01-17T11:00:00Z"
+  },
+  {
+    "id": "CMP-0010",
+    "title": "Transformer unit - calibration",
+    "projectId": "PRJ-005",
+    "locationId": 3,
+    "assetId": 8,
+    "assignedTo": 3,
+    "status": "done",
+    "priority": "Low",
+    "createdAt": "2025-01-16T10:00:00Z"
+  },
+  {
+    "id": "CMP-0011",
+    "title": "Water pump - vibration issue",
+    "projectId": "PRJ-004",
+    "locationId": 4,
+    "assetId": 5,
+    "assignedTo": 4,
+    "status": "escalated",
+    "priority": "Critical",
+    "createdAt": "2025-01-18T11:00:00Z"
+  },
+  {
+    "id": "CMP-0012",
+    "title": "Solar panel - inverter malfunction",
+    "projectId": "PRJ-002",
+    "locationId": 3,
+    "assetId": 3,
+    "assignedTo": 3,
+    "status": "todo",
+    "priority": "High",
+    "createdAt": "2025-01-18T11:45:00Z"
+  }
+]

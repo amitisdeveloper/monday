@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Water Pump - Reduced flow rate",
+    "description": "",
+    "status": "in_progress",
+    "priority": "High",
+    "assignee": "John Doe",
+    "tags": ["maintenance", "pump"]
+  },
+  {
+    "id": 2,
+    "title": "Water Pump - Vibration issue",
+    "description": "",
+    "status": "in_progress",
+    "priority": "Medium",
+    "assignee": "Jane Smith",
+    "tags": ["maintenance", "urgent"]
+  },
+  {
+    "id": 3,
+    "title": "Diesel Genset A1 - Fuel leak detected",
+    "description": "",
+    "status": "review",
+    "priority": "Critical",
+    "assignee": "Mike Johnson",
+    "tags": ["critical", "genset"]
+  },
+  {
+    "id": 4,
+    "title": "Pipeline cleaning schedule",
+    "description": "",
+    "status": "todo",
+    "priority": "Medium",
+    "assignee": "Sarah Williams",
+    "tags": ["maintenance"]
+  },
+  {
+    "id": 5,
+    "title": "Valve replacement - Block C",
+    "description": "",
+    "status": "done",
+    "priority": "High",
+    "assignee": "Tom Brown",
+    "tags": ["replacement", "block-c"]
+  }
+]

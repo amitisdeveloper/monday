@@ -1,0 +1,52 @@
+[
+  {
+    "id": "LOC-001",
+    "name": "BAGDOGRA Site",
+    "city": "BAGDOGRA",
+    "state": "West Bengal",
+    "region": "North",
+    "latitude": 26.7097,
+    "longitude": 88.3117,
+    "projectId": "HELA-001"
+  },
+  {
+    "id": "LOC-002",
+    "name": "AMRITSAR Hub",
+    "city": "AMRITSAR",
+    "state": "Punjab",
+    "region": "North",
+    "latitude": 31.6340,
+    "longitude": 74.8723,
+    "projectId": "HELA-001"
+  },
+  {
+    "id": "LOC-003",
+    "name": "GOA Center",
+    "city": "GOA",
+    "state": "Goa",
+    "region": "West",
+    "latitude": 15.2993,
+    "longitude": 74.1240,
+    "projectId": "HELA-002"
+  },
+  {
+    "id": "LOC-004",
+    "name": "MUMBAI Office",
+    "city": "MUMBAI",
+    "state": "Maharashtra",
+    "region": "West",
+    "latitude": 19.0760,
+    "longitude": 72.8777,
+    "projectId": "HELA-002"
+  },
+  {
+    "id": "LOC-005",
+    "name": "TRIVENDRAMU Operations",
+    "city": "TRIVENDRAMU",
+    "state": "Kerala",
+    "region": "South",
+    "latitude": 8.5241,
+    "longitude": 76.9366,
+    "projectId": "HELA-003"
+  }
+]

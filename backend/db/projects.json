@@ -1,0 +1,26 @@
+[
+  {
+    "id": "HELA-001",
+    "name": "ELTA",
+    "description": "Primary operations system",
+    "status": "operational",
+    "region": "North",
+    "manager": "Rajesh Kumar"
+  },
+  {
+    "id": "HELA-002",
+    "name": "MPR",
+    "description": "Main processing and routing system",
+    "status": "operational",
+    "region": "Central",
+    "manager": "Priya Sharma"
+  },
+  {
+    "id": "HELA-003",
+    "name": "hhhh",
+    "description": "Auxiliary support system",
+    "status": "partial",
+    "region": "South",
+    "manager": "Arun Singh"
+  }
+]

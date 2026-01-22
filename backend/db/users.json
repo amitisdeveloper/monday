@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "email": "admin@monday.com",
+    "password": "admin123",
+    "fullName": "Admin User",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "username": "alice",
+    "email": "alice@monday.com",
+    "password": "alice123",
+    "fullName": "Alice Johnson",
+    "role": "user"
+  },
+  {
+    "id": 3,
+    "username": "bob",
+    "email": "bob@monday.com",
+    "password": "bob123",
+    "fullName": "Bob Smith",
+    "role": "user"
+  },
+  {
+    "id": 4,
+    "username": "carol",
+    "email": "carol@monday.com",
+    "password": "carol123",
+    "fullName": "Carol Davis",
+    "role": "user"
+  },
+  {
+    "id": 5,
+    "username": "david",
+    "email": "david@monday.com",
+    "password": "david123",
+    "fullName": "David Wilson",
+    "role": "user"
+  }
+]

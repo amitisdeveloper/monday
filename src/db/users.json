@@ -1,0 +1,18 @@
+[
+  {
+    "id": "user_001",
+    "name": "John Doe",
+    "userName": "johndoe",
+    "email": "john@example.com",
+    "password": "hashedpassword",
+    "phoneNo": "1234567890",
+    "address": "123 Main St",
+    "dob": "1990-01-01",
+    "branchId": "branch_001",
+    "roleId": "role_001",
+    "departmentId": "dept_001",
+    "designation": "Manager",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-01T00:00:00Z"
+  }
+]

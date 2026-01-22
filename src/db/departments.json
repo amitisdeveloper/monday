@@ -1,0 +1,16 @@
+[
+  {
+    "id": "dept_001",
+    "name": "Operations",
+    "aliasName": "Ops",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "dept_002",
+    "name": "Maintenance",
+    "aliasName": "Maint",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-01T00:00:00Z"
+  }
+]

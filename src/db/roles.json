@@ -1,0 +1,16 @@
+[
+  {
+    "id": "role_001",
+    "name": "Administrator",
+    "aliasName": "Admin",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "role_002",
+    "name": "Technician",
+    "aliasName": "Tech",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-01T00:00:00Z"
+  }
+]

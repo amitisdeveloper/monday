@@ -1,0 +1,90 @@
+[
+  {
+    "id": "SYS-001",
+    "name": "ANTENNA A",
+    "type": "transmission",
+    "status": "operational",
+    "locationId": "LOC-001",
+    "projectId": "HELA-001",
+    "uptime": 99.8,
+    "lastMaintenance": "2025-01-15T10:00:00Z",
+    "frequency": "2.4GHz"
+  },
+  {
+    "id": "SYS-002",
+    "name": "ANTENNA B",
+    "type": "transmission",
+    "status": "operational",
+    "locationId": "LOC-002",
+    "projectId": "HELA-001",
+    "uptime": 99.5,
+    "lastMaintenance": "2025-01-16T14:30:00Z",
+    "frequency": "2.4GHz"
+  },
+  {
+    "id": "SYS-003",
+    "name": "POWER SYSTEM",
+    "type": "power",
+    "status": "operational",
+    "locationId": "LOC-001",
+    "projectId": "HELA-002",
+    "uptime": 100.0,
+    "lastMaintenance": "2025-01-18T08:00:00Z",
+    "capacity": "500kW"
+  },
+  {
+    "id": "SYS-004",
+    "name": "POWER SYSTEM",
+    "type": "power",
+    "status": "operational",
+    "locationId": "LOC-002",
+    "projectId": "HELA-002",
+    "uptime": 99.9,
+    "lastMaintenance": "2025-01-17T11:00:00Z",
+    "capacity": "100kW"
+  },
+  {
+    "id": "SYS-005",
+    "name": "COOLING SYSTEM",
+    "type": "climate",
+    "status": "operational",
+    "locationId": "LOC-003",
+    "projectId": "HELA-003",
+    "uptime": 98.2,
+    "lastMaintenance": "2025-01-14T09:15:00Z",
+    "tempRange": "18-24C"
+  },
+  {
+    "id": "SYS-006",
+    "name": "COOLING SYSTEM",
+    "type": "climate",
+    "status": "partial",
+    "locationId": "LOC-003",
+    "projectId": "HELA-003",
+    "uptime": 95.1,
+    "lastMaintenance": "2025-01-10T15:45:00Z",
+    "tempRange": "18-24C"
+  },
+  {
+    "id": "SYS-007",
+    "name": "POWER SYSTEM",
+    "type": "power",
+    "status": "non-operational",
+    "locationId": "LOC-004",
+    "projectId": "HELA-002",
+    "uptime": 50.0,
+    "lastMaintenance": "2025-01-12T07:30:00Z",
+    "capacity": "1000L/hr"
+  },
+  {
+    "id": "SYS-008",
+    "name": "ANTENNA A",
+    "type": "transmission",
+    "status": "operational",
+    "locationId": "LOC-004",
+    "projectId": "HELA-001",
+    "uptime": 99.3,
+    "lastMaintenance": "2025-01-18T06:00:00Z",
+    "capacity": "500L/hr"
+  }
+]

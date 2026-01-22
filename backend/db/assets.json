@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Diesel Genset A1",
+    "type": "Generator"
+  },
+  {
+    "id": 2,
+    "name": "Diesel Genset B1",
+    "type": "Generator"
+  },
+  {
+    "id": 3,
+    "name": "Solar Panel Array",
+    "type": "Solar Panel"
+  },
+  {
+    "id": 4,
+    "name": "Diesel Genset C1",
+    "type": "Generator"
+  },
+  {
+    "id": 5,
+    "name": "Water Pump",
+    "type": "Pump"
+  },
+  {
+    "id": 6,
+    "name": "Diesel Genset D1",
+    "type": "Generator"
+  },
+  {
+    "id": 7,
+    "name": "HVAC System",
+    "type": "HVAC"
+  },
+  {
+    "id": 8,
+    "name": "Transformer Unit",
+    "type": "Transformer"
+  }
+]
